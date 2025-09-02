@@ -8,7 +8,7 @@
 - 🎨 I enjoy creating **modern websites** with focus on **clean design** and **user experience**  
 - 💻 I also build **applications** and **programs** using **C#**, **JavaScript**, and other technologies  
 - 🚀 Passionate about exploring new tools, frameworks  
-- 📫 Reach me at: [nicolecrackxcx@gmail.com](mailto:nicolecrackxcx@gmail.com)
+- 📫 Reach me at: [yurikozukata1999@gmail.com](mailto:yurikozukata1999@gmail.com)
   
 ### ⚙️ My Dev Arsenal
 
