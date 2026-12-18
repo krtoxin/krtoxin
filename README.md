@@ -23,7 +23,7 @@ i make websites and apps, and i get way too invested in making them look nice
 <img src="https://skillicons.dev/icons?i=react,nextjs,vite,vue,nuxtjs,tailwind,bootstrap,flutter&theme=dark" />
 
 <sub>♡ backend & data</sub><br>
-<img src="https://skillicons.dev/icons?i=dotnet,blazor,nodejs,express,fastapi,postgres,sqlite,firebase&theme=dark" />
+<img src="https://skillicons.dev/icons?i=dotnet,nodejs,express,fastapi,postgres,sqlite,firebase&theme=dark" />
 
 <sub>♡ tools</sub><br>
 <img src="https://skillicons.dev/icons?i=git,githubactions,docker,azure&theme=dark" />
