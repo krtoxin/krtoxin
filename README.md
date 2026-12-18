@@ -17,18 +17,15 @@ i make websites and apps, and i get way too invested in making them look nice
 ### ⋆˙⟡ things i build with
 
 <sub>♡ languages</sub><br>
-<img src="https://skillicons.dev/icons?i=cs,py,js,ts,dart,html,css&theme=dark" />
+<img src="https://skillicons.dev/icons?i=cs,py,js,ts&theme=dark" />
 
 <sub>♡ web & mobile</sub><br>
-<img src="https://skillicons.dev/icons?i=react,nextjs,vite,vue,nuxtjs,tailwind,bootstrap,flutter&theme=dark" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,vue,nuxtjs,tailwind,bootstrap,flutter&theme=dark" />
 
-<sub>♡ backend & data</sub><br>
-<img src="https://skillicons.dev/icons?i=dotnet,nodejs,express,fastapi,postgres,sqlite,firebase&theme=dark" />
+<sub>♡ backend & tools</sub><br>
+<img src="https://skillicons.dev/icons?i=dotnet,nodejs,fastapi,postgres,sqlite,firebase,docker,githubactions,azure&theme=dark" />
 
-<sub>♡ tools</sub><br>
-<img src="https://skillicons.dev/icons?i=git,githubactions,docker,azure&theme=dark" />
-
-<sub>+ react native / expo & rest apis ♡</sub>
+<sub>+ react native & rest apis ♡</sub>
 
 ### ⋆˙⟡ lil stats
 
